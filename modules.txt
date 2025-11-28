@@ -1,0 +1,44 @@
+MODULE 1: Game (Window + Loop)
+Files: Game.h Game.cpp
+Does: Creates window, handles input, coordinates other modules
+Test: Pink window opens, ESC closes
+
+MODULE 2: Player (Girl Character)
+Files: Player.h Player.cpp
+Does: White rectangle moves with W/S keys, stays in bounds
+Test: White rect (left side) moves up/down with W/S
+
+MODULE 3: Paddle (AI Opponent)
+Files: Paddle.h Paddle.cpp
+Does: Gray rectangle (right side) follows invisible ball position
+Test: Gray rect (right side) moves smoothly
+
+MODULE 4: Ball (Food Physics)
+Files: Ball.h Ball.cpp
+Does: Yellow circle bounces between paddles, basic physics
+Test: Ball bounces left/right between paddles
+
+MODULE 5: Collision Detection
+In: Game.cpp update()
+Does: Ball hits paddles → bounces with angle
+Test: Ball changes direction on paddle hit
+
+MODULE 6: Player Sprites (Cuteness)
+Files: Update Player.cpp
+Does: Replace white rect with your 6 girl PNGs (idle/up/down/hit/sad/happy)
+Test: Cute girl sprites instead of rectangles
+
+MODULE 7: Ball + Paddle Sprites
+Files: Update Ball.cpp, Paddle.cpp
+Does: Cupcake ball + tray paddle sprites
+Test: Food ball + tray graphics
+
+MODULE 8: Combo System
+Files: Add Combo.h/cpp
+Does: Rally counter → "Order Combo x10 🍰" text
+Test: Text shows combo increasing
+
+MODULE 9: Background + Polish
+Files: Game.cpp render()
+Does: Café background, hearts, win/lose states
+Test: Complete cute café vibe
